@@ -1,0 +1,21 @@
+{
+  "base_commit": "28028c738e343ad51a4690a44826c3e7c47f6ba3",
+  "base_commit_sha": "d3ddc8aa27707ec5e2b13a65dfa4c1e2bc837497",
+  "branch": "code-review/d3ddc8aa-5186434cdb84",
+  "buggy_files": [
+    ".github/workflows/lint-python.yml",
+    "sendgrid/base_interface.py"
+  ],
+  "case_id": "5186434cdb84",
+  "code_base_b": "sendgrid/sendgrid-python",
+  "schema_version": 2,
+  "target_files": [
+    ".github/workflows/lint-python.yml",
+    "sendgrid/base_interface.py",
+    ".github/workflows/test-and-deploy.yml",
+    "examples/browsers/browsers.py",
+    "sendgrid/helpers/mail/category.py",
+    "sendgrid/helpers/mail/validators.py",
+    "test/unit/test_spam_check.py"
+  ]
+}
